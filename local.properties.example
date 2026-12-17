@@ -1,0 +1,125 @@
+# arch - Local Configuration
+# Copy this file to local.properties and fill in your values
+
+# ============================================================================
+# AI PROVIDER API KEYS
+# ============================================================================
+
+# OpenAI (GPT-4o, GPT-4o-mini, Whisper, TTS)
+OPENAI_API_KEY=
+
+# Anthropic (Claude 3.5 Sonnet, Haiku, Opus)
+ANTHROPIC_API_KEY=
+
+# Google Gemini (Gemini 1.5 Pro, Flash)
+GEMINI_API_KEY=
+
+# OpenRouter (access to 100+ models)
+OPENROUTER_API_KEY=
+
+# DeepSeek (DeepSeek Flash, Coder)
+DEEPSEEK_API_KEY=
+
+# ============================================================================
+# LOCAL AI SERVERS (Optional)
+# ============================================================================
+
+# Ollama (http://localhost:11434)
+OLLAMA_BASE_URL=http://localhost:11434
+
+# LM Studio (http://localhost:1234)
+LMSTUDIO_BASE_URL=http://localhost:1234
+
+# vLLM (http://localhost:8000)
+VLLM_BASE_URL=http://localhost:8000
+
+# Generic OpenAI-compatible endpoint
+OPENAI_COMPATIBLE_BASE_URL=
+OPENAI_COMPATIBLE_API_KEY=
+
+# ============================================================================
+# SPEECH-TO-TEXT (Local)
+# ============================================================================
+
+# Whisper.cpp server (start with: whisper-server --host 127.0.0.1 --port 8178)
+WHISPER_SERVER_URL=http://127.0.0.1:8178/v1/audio/transcriptions
+
+# Whisper model (base, small, medium, large, turbo)
+WHISPER_MODEL=base
+
+# ============================================================================
+# BRAIN SERVER (Freefall Protocol)
+# ============================================================================
+
+# WebSocket URL for Freefall brain
+BRAIN_URL=ws://127.0.0.1:8765/v1/session
+
+# Owner token for brain authentication (generated automatically if empty)
+OWNER_TOKEN=
+
+# ============================================================================
+# PLATFORM-SPECIFIC SETTINGS
+# ============================================================================
+
+# Windows
+WINDOWS_DPI_AWARENESS=true
+
+# macOS
+MACOS_REQUEST_PERMISSIONS_ON_START=true
+
+# Linux
+LINUX_PREFER_WAYLAND=false
+LINUX_XDG_PORTAL_TIMEOUT=10000
+
+# ============================================================================
+# PERFORMANCE TUNING
+# ============================================================================
+
+# Target FPS for screen capture (10-60)
+TARGET_FPS=30
+
+# Maximum frame width (320-3840)
+MAX_FRAME_WIDTH=1920
+
+# JPEG quality (10-100)
+JPEG_QUALITY=75
+
+# Frame change threshold (0.001-0.1)
+FRAME_CHANGE_THRESHOLD=0.01
+
+# ============================================================================
+# VOICE SETTINGS
+# ============================================================================
+
+# Wake word (empty to disable)
+WAKE_WORD=hey assistant
+
+# Language code (en, es, fr, de, etc.)
+VOICE_LANGUAGE=en
+
+# VAD threshold (0.1-0.9)
+VAD_THRESHOLD=0.5
+
+# ============================================================================
+# PORCUPINE WAKE WORD (Picovoice)
+# ============================================================================
+# Get free AccessKey at https://console.picovoice.ai/
+# Free tier: 3 wake words, personal use
+PORCUPINE_ACCESS_KEY=
+
+# Custom keyword file (.ppn) - optional, uses built-in "hey assistant" if not set
+# Download from https://console.picovoice.ai/ or create custom
+PORCUPINE_KEYWORD_PATH=
+
+# Sensitivity 0.0-1.0 (higher = more sensitive, more false positives)
+PORCUPINE_SENSITIVITY=0.5
+
+# ============================================================================
+# LOGGING
+# ============================================================================
+
+# Log level (DEBUG, INFO, WARN, ERROR)
+LOG_LEVEL=INFO
+
+# Log to file
+LOG_TO_FILE=false

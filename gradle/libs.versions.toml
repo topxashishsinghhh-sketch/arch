@@ -1,0 +1,102 @@
+[versions]
+kotlin = "2.0.20"
+compose = "1.6.10"
+composeCompiler = "2.0.20-1.6.10"
+coroutines = "1.8.1"
+serialization = "1.6.3"
+ktor = "3.0.3"
+okio = "3.9.0"
+datetime = "0.6.0"
+slf4j = "2.0.13"
+logback = "1.5.6"
+junit = "5.10.2"
+junitJupiter = "5.10.2"
+mockk = "1.13.15"
+jna = "5.14.0"
+robot = "1.0.0"
+androidxCore = "1.13.1"
+androidxAppcompat = "1.7.0"
+androidxActivity = "1.9.0"
+androidxLifecycle = "2.8.2"
+googleGuava = "33.0.0-android"
+composeUiTest = "1.6.10"
+kotlinxTest = "0.6.0"
+porcupine = "3.0.0"
+
+[libraries]
+# Kotlin & Compose
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+kotlin-serialization = { module = "org.jetbrains.kotlin:kotlin-serialization", version.ref = "kotlin" }
+compose-gradle-plugin = { module = "org.jetbrains.compose:compose-gradle-plugin", version.ref = "compose" }
+compose-compiler = { module = "org.jetbrains.kotlin:kotlin-compose-compiler-plugin", version.ref = "composeCompiler" }
+
+# Coroutines
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+
+# Serialization
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+
+# Ktor
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
+ktor-client-cio = { module = "io.ktor:ktor-client-cio", version.ref = "ktor" }
+ktor-client-websocket = { module = "io.ktor:ktor-client-websocket", version.ref = "ktor" }
+ktor-serialization-kotlinx = { module = "io.ktor:ktor-serialization-kotlinx", version.ref = "ktor" }
+
+# Okio
+okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
+okio-jvm = { module = "com.squareup.okio:okio-jvm", version.ref = "okio" }
+
+# DateTime
+kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "datetime" }
+
+# Logging
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+
+# Testing
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junitJupiter" }
+kotlinx-test = { module = "org.jetbrains.kotlinx:kotlin-test", version.ref = "kotlinxTest" }
+kotlinx-test-junit = { module = "org.jetbrains.kotlinx:kotlin-test-junit", version.ref = "kotlinxTest" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+compose-ui-test = { module = "androidx.compose.ui:ui-test-junit4", version.ref = "composeUiTest" }
+compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "composeUiTest" }
+
+# JNA for native interop
+jna = { module = "net.java.dev.jna:jna", version.ref = "jna" }
+jna-platform = { module = "net.java.dev.jna:jna-platform", version.ref = "jna" }
+
+# Porcupine Wake Word (Picovoice)
+porcupine = { module = "ai.picovoice:porcupine-java", version.ref = "porcupine" }
+
+# Robot for JVM input simulation
+robot = { module = "com.github.kwhat:jnativehook", version = "2.2.2" }
+
+# AndroidX
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidxCore" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidxAppcompat" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidxActivity" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "androidxLifecycle" }
+androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "androidxLifecycle" }
+
+# Google
+google-guava = { module = "com.google.guava:guava", version.ref = "googleGuava" }
+
+# Compose Multiplatform
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "compose" }
+compose-material-icons-extended = { module = "org.jetbrains.compose.material:material-icons-extended", version.ref = "compose" }
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose" }
+compose-ui-graphics = { module = "org.jetbrains.compose.ui:ui-graphics", version.ref = "compose" }
+compose-ui-text = { module = "org.jetbrains.compose.ui:ui-text", version.ref = "compose" }
+compose-ui-unit = { module = "org.jetbrains.compose.ui:ui-unit", version.ref = "compose" }
+compose-ui-util = { module = "org.jetbrains.compose.ui:ui-util", version.ref = "compose" }
+compose-desktop = { module = "org.jetbrains.compose.desktop:desktop-jvm", version.ref = "compose" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
+android-application = { id = "com.android.application", version = "8.5.0" }
+android-library = { id = "com.android.library", version = "8.5.0" }

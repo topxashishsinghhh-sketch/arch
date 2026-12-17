@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!*/src/main/**/build.gradle.kts
+!*/src/test/**/build.gradle.kts
+
+# Local configuration
+local.properties
+*.local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Native build outputs
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.tar.gz
+*.app/
+*.exe
+
+# JNA native libraries
+*.dll
+*.so
+*.dylib
+
+# Kotlin Multiplatform
+.native/
+.m2/
+
+# Compose Multiplatform
+compose-web/
+
+# Test reports
+test-results/
+
+# Coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Dependency lock files (keep these)
+# gradle/dependency-locks/
